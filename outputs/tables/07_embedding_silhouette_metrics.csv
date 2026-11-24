@@ -1,0 +1,4 @@
+model,silhouette_class_internal,silhouette_class_combined,silhouette_source_combined,silhouette_apple_voc_vs_afqc
+cnn_baseline,0.7593,0.532,0.1065,0.6195
+mobilenetv3small,0.6214,0.4558,0.1767,0.4547
+mobilenetv3small_final,0.5639,0.4548,0.1058,0.344

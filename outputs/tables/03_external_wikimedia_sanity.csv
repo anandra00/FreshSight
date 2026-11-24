@@ -1,0 +1,4 @@
+model,n,correct,accuracy,binary_fresh_acc
+cnn_baseline,16,9,0.5625,0.6875
+mobilenetv3small,16,12,0.75,0.875
+mobilenetv3small_final,16,12,0.75,0.9375

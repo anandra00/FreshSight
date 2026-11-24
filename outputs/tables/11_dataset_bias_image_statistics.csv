@@ -1,0 +1,10 @@
+source,class,n_sampled,median_obj_w,median_obj_h,mean_aspect,mean_brightness,std_brightness,mean_saturation,mean_sharpness,mean_white_bg_pct
+AFQC,fresh_apple,250,800.0,600.0,1.33,145.72,7.35,55.95,2596.39,25.7
+AFQC,rotten_apple,250,689.5,566.0,1.26,154.7,22.97,65.96,970.18,21.58
+Banana_overripe,rotten_banana,250,1591.0,1922.5,0.94,197.13,14.05,24.53,292.32,24.47
+VOC_internal,fresh_apple,250,215.0,213.5,1.02,143.55,26.62,115.78,118.27,4.55
+VOC_internal,fresh_banana,250,233.0,307.0,0.92,159.64,25.29,107.5,100.02,2.06
+VOC_internal,fresh_orange,250,191.0,192.0,1.0,159.31,26.99,172.79,75.71,1.82
+VOC_internal,rotten_apple,178,396.0,379.0,1.04,191.2,24.91,103.98,506.93,21.78
+VOC_internal,rotten_banana,250,184.5,291.5,0.83,156.42,20.88,102.52,387.58,7.71
+VOC_internal,rotten_orange,250,417.0,400.0,1.05,199.06,26.99,107.22,544.04,10.46

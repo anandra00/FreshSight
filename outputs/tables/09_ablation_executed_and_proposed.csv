@@ -1,0 +1,12 @@
+ablation_group,variant,description,status,int_acc,int_macro_f1,int_rotten_apple_recall,ext_acc,ext_macro_f1_present
+Backbone & External Data,A1_frozen_backbone_stage1,Stage 1: Frozen ImageNet backbone (Internal only),Executed,0.9836601307189542,0.9712616392872704,0.9615384615384616,0.622093023255814,0.6201974402210927
+Backbone & External Data,A2_finetune_40layers_stage2,"Stage 2: Unfreeze 40 layers (Internal only, no ext data)",Executed,0.9923747276688453,0.9909639707604513,1.0,0.5901162790697675,0.5606458016676178
+Backbone & External Data,A3_external_finetune_raw,+ External data fine-tune (raw neural head),Executed,0.8877995642701525,0.8434408300858358,1.0,0.9563953488372093,0.955499297877811
+Backbone & External Data,A4_external_recalibrated,+ External data + recalibrated linear head (Final),Executed,0.9891067538126361,0.9807020664403635,0.9615384615384616,0.9709302325581395,0.9703651019440493
+Class Weight (GAP Probe),B1_no_class_weight,GAP Linear Head: class_weight=None (natural),Executed,0.9945533769063181,0.9901497058605898,0.9615384615384616,0.6744186046511628,0.6633419618331629
+Class Weight (GAP Probe),B2_sqrt_class_weight,GAP Linear Head: class_weight ~ n^(-0.5) (analog sampler p=0.5),Executed,0.9945533769063181,0.9901497058605898,0.9615384615384616,0.686046511627907,0.6719180515336601
+Class Weight (GAP Probe),B3_balanced_class_weight,GAP Linear Head: class_weight='balanced' (inverse freq),Executed,0.9923747276688453,0.9884026313622686,1.0,0.6598837209302325,0.636645754157073
+Proposed End-to-End (GPU),P1_no_augmentation_e2e,Usulan: Full retrain tanpa augmentasi (butuh GPU; ~32-210 mnt/run di CPU),Proposed (Not Run - CPU Limit),,,,,
+Proposed End-to-End (GPU),P2_no_aux_head_e2e,Usulan: Full retrain MobileNetV3 tanpa AUX_FRESH_HEAD,Proposed (Not Run - CPU Limit),,,,,
+Proposed End-to-End (GPU),P3_label_smoothing_0_e2e,Usulan: Full retrain dengan label_smoothing=0.0 vs 0.1,Proposed (Not Run - CPU Limit),,,,,
+Proposed End-to-End (GPU),P4_multiseed_3runs_e2e,Usulan: Multi-seed (3 seed) full retrain untuk mean +/- std,Proposed (Not Run - CPU Limit),,,,,

@@ -1,0 +1,4 @@
+model,label,format,params,size_mb,flops_M,macs_M,train_time_total_s,train_time_per_epoch_s,b1_mean_ms,b1_std_ms,b1_median_ms,b1_p95_ms,b1_throughput_fps,b32_throughput_fps,py_peak_mem_mb,b1_graph_mean_ms,b1_graph_std_ms,b1_graph_fps
+cnn_baseline,CNN Baseline,Keras (.keras),423526,4.925,1483.12,741.56,12642.0,505.7,46.103,2.025,46.1,49.257,21.69,54.486,0.346,9.515,1.098,105.09
+mobilenetv3small,MobileNetV3Small (Internal),Keras (.keras),942582,4.138,116.02,58.01,1920.9,76.8,225.312,5.718,224.203,235.368,4.438,80.862,2.405,7.52,0.516,132.98
+mobilenetv3small_final,MobileNetV3Small (Final Recal.),Keras (.keras),942582,4.133,116.02,58.01,1920.9,76.8,226.293,9.057,224.066,240.27,4.419,80.586,2.407,9.131,0.821,109.51

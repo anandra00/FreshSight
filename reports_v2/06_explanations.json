@@ -1,0 +1,179 @@
+{
+  "n_contoh": 12,
+  "akurasi_pada_contoh": 0.75,
+  "kalibrasi": [
+    {
+      "buah": "apple",
+      "n_fresh": 150,
+      "n_rotten": 125,
+      "defek_fresh": 0.1228,
+      "defek_rotten": 0.1593,
+      "thr_defek": 0.141,
+      "warna_fresh": 1.4828,
+      "warna_rotten": 2.884,
+      "thr_warna": 2.1834,
+      "tekstur_fresh": 723.019,
+      "tekstur_rotten": 2715.1769,
+      "thr_tekstur": 1719.0979,
+      "bercak_fresh": 6.8,
+      "bercak_rotten": 8.616,
+      "thr_bercak": 7.708
+    },
+    {
+      "buah": "banana",
+      "n_fresh": 150,
+      "n_rotten": 150,
+      "defek_fresh": 0.139,
+      "defek_rotten": 0.2898,
+      "thr_defek": 0.2144,
+      "warna_fresh": 1.5294,
+      "warna_rotten": 2.462,
+      "thr_warna": 1.9957,
+      "tekstur_fresh": 810.3824,
+      "tekstur_rotten": 4477.2264,
+      "thr_tekstur": 2643.8044,
+      "bercak_fresh": 6.2733,
+      "bercak_rotten": 9.0267,
+      "thr_bercak": 7.65
+    },
+    {
+      "buah": "orange",
+      "n_fresh": 150,
+      "n_rotten": 150,
+      "defek_fresh": 0.1427,
+      "defek_rotten": 0.1661,
+      "thr_defek": 0.1544,
+      "warna_fresh": 1.5639,
+      "warna_rotten": 2.6964,
+      "thr_warna": 2.1302,
+      "tekstur_fresh": 392.8593,
+      "tekstur_rotten": 3483.3786,
+      "thr_tekstur": 1938.119,
+      "bercak_fresh": 5.2667,
+      "bercak_rotten": 8.1467,
+      "thr_bercak": 6.7067
+    }
+  ],
+  "contoh": [
+    {
+      "asli": "fresh_apple",
+      "prediksi": "fresh_apple",
+      "confidence": 0.9048,
+      "rasio_defek": 0.0024,
+      "jumlah_bercak": 1,
+      "jarak_warna": 2.9054,
+      "tekstur": 951.65,
+      "penjelasan": "Apel ini dinilai segar (keyakinan 90,5%), tetapi ada tanda-tanda awal: warna kulitnya kecokelatan dan kemerahan dibanding buah segar; bercak-bercak itu sekitar 54% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "fresh_apple",
+      "prediksi": "fresh_apple",
+      "confidence": 0.9331,
+      "rasio_defek": 0.1029,
+      "jumlah_bercak": 9,
+      "jarak_warna": 1.0116,
+      "tekstur": 299.36,
+      "penjelasan": "Apel ini dinilai segar (keyakinan 93,3%), tetapi ada tanda-tanda awal: ada 9 bercak; yang terbesar menutupi sekitar 7% permukaan dan berada di bagian tengah; bercak-bercak itu sekitar 39% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "rotten_apple",
+      "prediksi": "rotten_apple",
+      "confidence": 0.9126,
+      "rasio_defek": 0.0757,
+      "jumlah_bercak": 7,
+      "jarak_warna": 4.371,
+      "tekstur": 3403.0,
+      "penjelasan": "Apel ini dinilai tidak segar (keyakinan 91,3%). Alasan: warna kulitnya lebih pucat dan kecokelatan dibanding buah segar; permukaan kulitnya sekitar 5 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 21% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "rotten_apple",
+      "prediksi": "rotten_apple",
+      "confidence": 0.9803,
+      "rasio_defek": 0.1285,
+      "jumlah_bercak": 17,
+      "jarak_warna": 3.1225,
+      "tekstur": 4235.34,
+      "penjelasan": "Apel ini dinilai tidak segar (keyakinan 98,0%). Alasan: ada 17 bercak; yang terbesar menutupi sekitar 8% permukaan dan berada di bagian atas; warna kulitnya lebih pucat dibanding buah segar; permukaan kulitnya sekitar 6 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 36% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian atas."
+    },
+    {
+      "asli": "fresh_banana",
+      "prediksi": "fresh_banana",
+      "confidence": 0.9069,
+      "rasio_defek": 0.1126,
+      "jumlah_bercak": 8,
+      "jarak_warna": 1.1361,
+      "tekstur": 707.17,
+      "penjelasan": "Pisang ini dinilai segar (keyakinan 90,7%), tetapi ada tanda-tanda awal: ada 8 bercak; yang terbesar menutupi sekitar 7% permukaan dan berada di bagian kiri bawah; bercak-bercak itu sekitar 27% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "fresh_banana",
+      "prediksi": "fresh_banana",
+      "confidence": 0.9401,
+      "rasio_defek": 0.0982,
+      "jumlah_bercak": 9,
+      "jarak_warna": 1.576,
+      "tekstur": 1701.75,
+      "penjelasan": "Pisang ini dinilai segar (keyakinan 94,0%), tetapi ada tanda-tanda awal: ada 9 bercak; yang terbesar menutupi sekitar 6% permukaan dan berada di bagian bawah; bercak-bercak itu sekitar 28% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "rotten_banana",
+      "prediksi": "rotten_banana",
+      "confidence": 0.8846,
+      "rasio_defek": 0.2538,
+      "jumlah_bercak": 25,
+      "jarak_warna": 1.7076,
+      "tekstur": 2072.87,
+      "penjelasan": "Pisang ini dinilai tidak segar (keyakinan 88,5%). Alasan: sekitar 25% permukaan buah tertutup bercak gelap/kecokelatan, sekitar 1,8 kali lebih luas daripada buah segar; ada 25 bercak; yang terbesar menutupi sekitar 19% permukaan dan berada di bagian tengah; bercak-bercak itu sekitar 41% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian kiri."
+    },
+    {
+      "asli": "rotten_banana",
+      "prediksi": "rotten_banana",
+      "confidence": 0.9174,
+      "rasio_defek": 0.3416,
+      "jumlah_bercak": 9,
+      "jarak_warna": 1.5665,
+      "tekstur": 4412.39,
+      "penjelasan": "Pisang ini dinilai tidak segar (keyakinan 91,7%). Alasan: sekitar 34% permukaan buah tertutup bercak gelap/kecokelatan, sekitar 2,5 kali lebih luas daripada buah segar; ada 9 bercak; yang terbesar menutupi sekitar 32% permukaan dan berada di bagian tengah; permukaan kulitnya sekitar 5 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 45% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "fresh_orange",
+      "prediksi": "fresh_orange",
+      "confidence": 0.9231,
+      "rasio_defek": 0.1375,
+      "jumlah_bercak": 5,
+      "jarak_warna": 1.9183,
+      "tekstur": 211.09,
+      "penjelasan": "Jeruk ini dinilai segar (keyakinan 92,3%), tetapi ada tanda-tanda awal: bercak-bercak itu sekitar 67% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "fresh_banana",
+      "prediksi": "rotten_banana",
+      "confidence": 0.6122,
+      "rasio_defek": 0.1597,
+      "jumlah_bercak": 10,
+      "jarak_warna": 1.2897,
+      "tekstur": 3356.53,
+      "penjelasan": "Pisang ini dinilai tidak segar (keyakinan 61,2%). Alasan: ada 10 bercak; yang terbesar menutupi sekitar 7% permukaan dan berada di bagian atas; permukaan kulitnya sekitar 4 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 43% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian atas."
+    },
+    {
+      "asli": "fresh_apple",
+      "prediksi": "fresh_orange",
+      "confidence": 0.5615,
+      "rasio_defek": 0.2385,
+      "jumlah_bercak": 12,
+      "jarak_warna": 3.5908,
+      "tekstur": 4101.56,
+      "penjelasan": "Jeruk ini dinilai segar (keyakinan 56,1%), tetapi ada tanda-tanda awal: sekitar 24% permukaan buah tertutup bercak gelap/kecokelatan, sekitar 1,7 kali lebih luas daripada buah segar; ada 12 bercak; yang terbesar menutupi sekitar 19% permukaan dan berada di bagian bawah; warna kulitnya lebih gelap, kurang kuning, dan kemerahan dibanding buah segar; permukaan kulitnya sekitar 10 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 47% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian tengah."
+    },
+    {
+      "asli": "fresh_banana",
+      "prediksi": "rotten_banana",
+      "confidence": 0.5688,
+      "rasio_defek": 0.1571,
+      "jumlah_bercak": 8,
+      "jarak_warna": 1.2676,
+      "tekstur": 3560.07,
+      "penjelasan": "Pisang ini dinilai tidak segar (keyakinan 56,9%). Alasan: ada 8 bercak; yang terbesar menutupi sekitar 8% permukaan dan berada di bagian atas; permukaan kulitnya sekitar 4 kali lebih kasar dan berkeriput dibanding buah segar; bercak-bercak itu sekitar 43% lebih gelap daripada warna kulit di sekitarnya. Bagian yang paling diperhatikan saat penilaian ada di bagian atas."
+    }
+  ]
+}

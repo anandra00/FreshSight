@@ -1,0 +1,4 @@
+model,subset,acc_6class,acc_binary_fresh_rotten,recall_fresh_orange_6cls,recall_rotten_orange_6cls,cross_fruit_rate,pct_blackspotted_pred_rotten,pct_cankered_pred_rotten,pct_green_pred_fresh
+cnn_baseline,Mendeley fresh+rotten (n=400),0.505,0.855,0.725,0.285,0.495,0.89,0.93,0.62
+mobilenetv3small,Mendeley fresh+rotten (n=400),0.74,0.875,0.925,0.555,0.195,0.29,0.81,0.04
+mobilenetv3small_final,Mendeley fresh+rotten (n=400),0.6075,0.9575,0.905,0.31,0.39,0.82,0.96,0.06

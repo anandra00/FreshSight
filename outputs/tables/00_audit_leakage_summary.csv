@@ -1,0 +1,9 @@
+check,count,total,pct
+Internal test -> train (dHash <= 2),0,918,0.0
+Internal test -> train (dHash <= 4),80,918,8.71
+Internal test -> train (flip dHash <= 2),36,918,3.92
+Internal test -> train (cos_sim > 0.98),168,918,18.3
+Internal strict leak-free subset,734,918,79.96
+External test -> train (raw flip dHash <= 2),3,344,0.87
+External test -> train (cos_sim > 0.98),17,344,4.94
+External strict leak-free subset,327,344,95.06

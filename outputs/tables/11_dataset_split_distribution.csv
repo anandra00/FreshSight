@@ -1,0 +1,8 @@
+label6,int_train,int_val,int_test,ext_train,ext_val,ext_test,int_total,ext_total,grand_total_10433,used_ex_extval_10314
+fresh_apple,1288,201,237,1011,0,116,1726,1127,2853,2853
+rotten_apple,125,27,26,1028,0,109,178,1137,1315,1315
+fresh_banana,1600,332,316,0,0,0,2248,0,2248,2248
+rotten_banana,570,95,113,954,119,119,778,1192,1970,1851
+fresh_orange,1295,252,177,0,0,0,1724,0,1724,1724
+rotten_orange,229,45,49,0,0,0,323,0,323,323
+TOTAL,5107,952,918,2993,119,344,6977,3456,10433,10314

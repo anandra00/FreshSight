@@ -1,0 +1,17 @@
+file,true,base_pred,base_conf,auto_pred,auto_conf,base_ok,auto_ok,bbox,source
+fresh_apple__0__Red_Apple.jpg,fresh_apple,rotten_apple,0.913358211517334,rotten_apple,0.7422431707382202,False,False,"(24, 23, 468, 453)",https://commons.wikimedia.org/wiki/File:Red_Apple.jpg
+fresh_apple__1__Apple.jpg,fresh_apple,fresh_apple,0.6074973344802856,fresh_banana,0.7675434947013855,True,False,"(42, 0, 500, 333)",https://commons.wikimedia.org/wiki/File:Apple.jpg
+fresh_banana__0__Banana-Single.jpg,fresh_banana,fresh_banana,0.981166422367096,fresh_banana,0.981166422367096,True,True,"(0, 0, 500, 441)",https://commons.wikimedia.org/wiki/File:Banana-Single.jpg
+fresh_banana__1__Banana_isolated_on_white.jpg,fresh_banana,fresh_banana,0.9991563558578491,fresh_banana,0.99977046251297,True,True,"(26, 85, 484, 312)",https://commons.wikimedia.org/wiki/File:Banana_isolated_on_white.jpg
+fresh_orange__0__Orange-Fruit-Pieces.jpg,fresh_orange,fresh_orange,0.8750559091567993,fresh_orange,0.8750559091567993,True,True,"(0, 0, 500, 321)",https://commons.wikimedia.org/wiki/File:Orange-Fruit-Pieces.jpg
+fresh_orange__1__Ambersweet_oranges.jpg,fresh_orange,fresh_orange,0.654011070728302,fresh_orange,0.6963904500007629,True,True,"(0, 8, 444, 475)",https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg
+fresh_orange__2__Oranges_-_whole-halved-segment.jpg,fresh_orange,fresh_orange,0.9950200319290161,fresh_orange,0.9909273386001587,True,True,"(0, 0, 500, 321)",https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg
+rotten_apple__0__Rotten_Apple_01.jpg,rotten_apple,rotten_apple,0.9933605790138245,rotten_apple,0.9929017424583435,True,True,"(0, 61, 489, 500)",https://commons.wikimedia.org/wiki/File:Rotten_Apple_01.jpg
+rotten_apple__1__Rotten_Apple_02.jpg,rotten_apple,rotten_apple,0.9998302459716797,rotten_apple,0.9569334983825684,True,True,"(52, 81, 423, 442)",https://commons.wikimedia.org/wiki/File:Rotten_Apple_02.jpg
+rotten_apple__2__Rotten_Apple_03.jpg,rotten_apple,rotten_apple,0.999840497970581,rotten_apple,0.9742369651794434,True,True,"(67, 43, 421, 423)",https://commons.wikimedia.org/wiki/File:Rotten_Apple_03.jpg
+rotten_banana__0__Extremely_overripe_banana.jpg,rotten_banana,rotten_banana,0.99910968542099,rotten_banana,0.9996976852416992,True,True,"(22, 177, 400, 500)",https://commons.wikimedia.org/wiki/File:Extremely_overripe_banana.jpg
+rotten_banana__1__Overripe_banana_20211221_152406.jpg,rotten_banana,rotten_apple,0.9940807223320007,rotten_apple,0.9975932240486145,False,False,"(0, 47, 500, 265)",https://commons.wikimedia.org/wiki/File:Overripe_banana_20211221_152406.jpg
+rotten_banana__2__Overripe_kitchen_bananas.jpg,rotten_banana,rotten_apple,0.8958997130393982,rotten_apple,0.8985590934753418,False,False,"(96, 17, 500, 329)",https://commons.wikimedia.org/wiki/File:Overripe_kitchen_bananas.jpg
+rotten_orange__0__Moldy_orange_in_lake.jpg,rotten_orange,rotten_orange,0.9789830446243286,rotten_orange,0.8366038203239441,True,True,"(65, 38, 363, 334)",https://commons.wikimedia.org/wiki/File:Moldy_orange_in_lake.jpg
+rotten_orange__1__Still_Life_Photography_Rotten_Orange.jpg,rotten_orange,rotten_orange,0.5969101786613464,rotten_banana,0.4662555158138275,True,False,"(0, 0, 379, 333)",https://commons.wikimedia.org/wiki/File:Still_Life_Photography_Rotten_Orange.jpg
+rotten_orange__2__Rotten_Oranges.JPG,rotten_orange,rotten_apple,0.6076820492744446,rotten_apple,0.36235806345939636,False,False,"(85, 21, 478, 375)",https://commons.wikimedia.org/wiki/File:Rotten_Oranges.JPG

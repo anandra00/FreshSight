@@ -1,0 +1,7 @@
+class,train_count,natural_pct,sampler_p05_pct,upsample_factor,test_support,recall_cnn_baseline,f1_cnn_baseline,recall_mobilenetv3small,f1_mobilenetv3small,recall_mobilenetv3small_final,f1_mobilenetv3small_final
+fresh_apple,1288,25.22,22.14,0.88,237,0.9916,0.9937,0.9916,0.9958,0.9873,0.9894
+rotten_apple,125,2.45,6.9,2.82,26,0.9615,0.9434,1.0,0.9811,0.9615,0.9259
+fresh_banana,1600,31.33,24.68,0.79,316,0.9937,0.9952,0.9873,0.9921,0.9873,0.9921
+rotten_banana,570,11.16,14.73,1.32,113,0.9912,0.9912,0.9912,0.9825,0.9912,0.9825
+fresh_orange,1295,25.36,22.21,0.88,177,0.9944,0.9944,1.0,0.9944,0.9944,0.9944
+rotten_orange,229,4.48,9.34,2.08,49,1.0,0.9899,1.0,1.0,1.0,1.0

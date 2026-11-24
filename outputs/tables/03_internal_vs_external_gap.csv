@@ -1,0 +1,10 @@
+model,fruit,external_source,internal_acc,external_acc,gap_pp
+cnn_baseline,apple,AFQC (n=225),0.9885931558935361,0.05333333333333334,93.52598225602028
+cnn_baseline,banana (rotten only ext),Banana_overripe (n=119),0.9911504424778761,1.0,-0.8849557522123908
+cnn_baseline,orange (Mendeley zero-shot),"Mendeley orange (n=400, zero-shot)",0.995575221238938,0.505,49.057522123893804
+mobilenetv3small,apple,AFQC (n=225),0.9923954372623575,0.37333333333333335,61.90621039290241
+mobilenetv3small,banana (rotten only ext),Banana_overripe (n=119),0.9911504424778761,1.0,-0.8849557522123908
+mobilenetv3small,orange (Mendeley zero-shot),"Mendeley orange (n=400, zero-shot)",1.0,0.74,26.0
+mobilenetv3small_final,apple,AFQC (n=225),0.9847908745247148,0.9555555555555556,2.9235318969159207
+mobilenetv3small_final,banana (rotten only ext),Banana_overripe (n=119),0.9911504424778761,1.0,-0.8849557522123908
+mobilenetv3small_final,orange (Mendeley zero-shot),"Mendeley orange (n=400, zero-shot)",0.995575221238938,0.6075,38.807522123893804

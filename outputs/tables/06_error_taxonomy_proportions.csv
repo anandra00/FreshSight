@@ -1,0 +1,21 @@
+model,split,taxonomy_category,count,total_errors,pct
+cnn_baseline,external_test,Domain shift latar kompleks / lintas buah,184,213,86.4
+cnn_baseline,external_test,Latar kompleks on-tree + pencahayaan/pucat (AFQC),2,213,0.9
+cnn_baseline,external_test,Tanda busuk kecil / mirip fresh,27,213,12.7
+cnn_baseline,internal_test,Blur / tekstur tanda busuk halus,1,7,14.3
+cnn_baseline,internal_test,Fresh tampak kusam / bercak alami mirip busuk,2,7,28.6
+cnn_baseline,internal_test,Kemiripan lintas buah / warna-bentuk,1,7,14.3
+cnn_baseline,internal_test,Potensi label noise / fresh-rotten batas ambigu (high-conf),2,7,28.6
+cnn_baseline,internal_test,Tanda busuk kecil / mirip fresh,1,7,14.3
+mobilenetv3small,external_test,Domain shift latar kompleks / lintas buah,112,141,79.4
+mobilenetv3small,external_test,Latar kompleks on-tree + pencahayaan/pucat (AFQC),3,141,2.1
+mobilenetv3small,external_test,Tanda busuk kecil / mirip fresh,26,141,18.4
+mobilenetv3small,internal_test,Fresh tampak kusam / bercak alami mirip busuk,2,7,28.6
+mobilenetv3small,internal_test,Kemiripan lintas buah / warna-bentuk,2,7,28.6
+mobilenetv3small,internal_test,Potensi label noise / fresh-rotten batas ambigu (high-conf),3,7,42.9
+mobilenetv3small_final,external_test,Latar kompleks on-tree + pencahayaan/pucat (AFQC),8,10,80.0
+mobilenetv3small_final,external_test,Latar kompleks on-tree / objek kecil-terhalang (AFQC),2,10,20.0
+mobilenetv3small_final,internal_test,Fresh tampak kusam / bercak alami mirip busuk,1,10,10.0
+mobilenetv3small_final,internal_test,Kemiripan lintas buah / warna-bentuk,2,10,20.0
+mobilenetv3small_final,internal_test,Potensi label noise / fresh-rotten batas ambigu (high-conf),6,10,60.0
+mobilenetv3small_final,internal_test,Tanda busuk kecil / mirip fresh,1,10,10.0

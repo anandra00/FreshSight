@@ -1,0 +1,6 @@
+loso_fold,held_out_source,n_test,accuracy,macro_f1_present
+Hold out AFQC_apple (Train: VOC only),AFQC_apple,225,0.5022222222222222,0.5956840836893416
+Hold out Banana_overripe (Train: VOC only),Banana_overripe,119,1.0,1.0
+Hold out AFQC (Train: VOC + Banana_ext),AFQC_apple,225,0.4311111111111111,0.5436274509803921
+Hold out Banana_ext (Train: VOC + AFQC),Banana_overripe,119,1.0,1.0
+"Hold out VOC (Train: AFQC + Banana_ext only, 3 overlapping classes)",VOC_internal (3 classes),376,0.3670212765957447,0.39162196679438055

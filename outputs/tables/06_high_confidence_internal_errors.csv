@@ -1,0 +1,16 @@
+model,split,source,crop_path,filename,orig_9class,true_label,pred_label,confidence,high_conf_gt85,taxonomy_category
+cnn_baseline,internal_test,VOC_internal,data/crops/all/fresh_banana/2164__02141.jpg,2164.jpg,normal_banana,fresh_banana,fresh_orange,0.9685225486755372,1,Kemiripan lintas buah / warna-bentuk
+cnn_baseline,internal_test,VOC_internal,data/crops/all/fresh_banana/2712__04237.jpg,2712.jpg,fresh_banana,fresh_banana,rotten_banana,0.9044117331504822,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+cnn_baseline,internal_test,VOC_internal,data/crops/all/rotten_banana/3191__05921.jpg,3191.jpg,rotten_banana,rotten_banana,fresh_banana,0.9261785745620728,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small,internal_test,VOC_internal,data/crops/all/fresh_banana/2164__02141.jpg,2164.jpg,normal_banana,fresh_banana,fresh_orange,0.9092702269554138,1,Kemiripan lintas buah / warna-bentuk
+mobilenetv3small,internal_test,VOC_internal,data/crops/all/fresh_banana/2712__04237.jpg,2712.jpg,fresh_banana,fresh_banana,rotten_banana,0.9016497135162354,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small,internal_test,VOC_internal,data/crops/all/rotten_banana/3191__05921.jpg,3191.jpg,rotten_banana,rotten_banana,fresh_banana,0.9434208869934082,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small,internal_test,VOC_internal,data/crops/all/fresh_apple/781__06500.jpg,781.jpg,fresh_apple,fresh_apple,rotten_apple,0.9093990921974182,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_banana/2164__02141.jpg,2164.jpg,normal_banana,fresh_banana,fresh_orange,0.999892234802246,1,Kemiripan lintas buah / warna-bentuk
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_banana/2712__04237.jpg,2712.jpg,fresh_banana,fresh_banana,rotten_banana,0.9971678853034972,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_banana/2970__05232.jpg,2970.jpg,fresh_banana,fresh_banana,rotten_banana,0.8330873250961304,0,Fresh tampak kusam / bercak alami mirip busuk
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_banana/2981__05291.jpg,2981.jpg,fresh_banana,fresh_banana,rotten_banana,0.9287908673286438,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/rotten_banana/3191__05921.jpg,3191.jpg,rotten_banana,rotten_banana,fresh_banana,0.9999468326568604,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_apple/591__06299.jpg,591.jpg,fresh_apple,fresh_apple,rotten_apple,0.9999957084655762,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_apple/655__06369.jpg,655.jpg,fresh_apple,fresh_apple,rotten_apple,0.9285626411437988,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)
+mobilenetv3small_final,internal_test,VOC_internal,data/crops/all/fresh_apple/781__06500.jpg,781.jpg,fresh_apple,fresh_apple,rotten_apple,0.9925762414932252,1,Potensi label noise / fresh-rotten batas ambigu (high-conf)

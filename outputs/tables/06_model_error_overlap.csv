@@ -1,0 +1,3 @@
+split,n,err_cnn,err_mnv3,err_mnv3_final,both_cnn_and_mnv3,only_cnn_not_mnv3,only_mnv3_not_cnn,jaccard_cnn_mnv3
+internal_test,918,7,7,10,4,3,3,0.4
+external_test,344,213,141,10,139,74,2,0.6465
