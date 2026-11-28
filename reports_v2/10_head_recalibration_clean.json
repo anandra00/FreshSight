@@ -1,0 +1,352 @@
+{
+  "seed": 42,
+  "backbone": "models_v2\\mobilenetv3small_external.keras",
+  "saved_model": null,
+  "train_sizes": {
+    "orig_train": 5107,
+    "ext_fit": 2544
+  },
+  "val_sizes": {
+    "orig_val": 952,
+    "ext_val": 119,
+    "ext_holdout_disjoint": 449
+  },
+  "disjoint_verified": true,
+  "selected_C": 0.1,
+  "C_grid": [
+    {
+      "C": 0.01,
+      "val_accuracy": 0.9868421052631579,
+      "val_macro_f1_present": 0.9761536788036467
+    },
+    {
+      "C": 0.03,
+      "val_accuracy": 0.9901315789473685,
+      "val_macro_f1_present": 0.9814725481479152
+    },
+    {
+      "C": 0.1,
+      "val_accuracy": 0.9907894736842106,
+      "val_macro_f1_present": 0.9821725797088261
+    },
+    {
+      "C": 0.3,
+      "val_accuracy": 0.9901315789473685,
+      "val_macro_f1_present": 0.9796370729002893
+    },
+    {
+      "C": 1.0,
+      "val_accuracy": 0.9901315789473685,
+      "val_macro_f1_present": 0.9796114724797369
+    },
+    {
+      "C": 3.0,
+      "val_accuracy": 0.9888157894736842,
+      "val_macro_f1_present": 0.9780037629683632
+    }
+  ],
+  "tests": {
+    "orig_test_918": {
+      "n": 918,
+      "present_classes": [
+        "fresh_apple",
+        "rotten_apple",
+        "fresh_banana",
+        "rotten_banana",
+        "fresh_orange",
+        "rotten_orange"
+      ],
+      "accuracy": 0.9901960784313726,
+      "macro_f1_present": 0.981958483936633,
+      "macro_f1_all6": 0.981958483936633,
+      "weighted_f1": 0.990340810989347,
+      "per_class": {
+        "fresh_apple": {
+          "precision": 1.0,
+          "recall": 0.9831223628691983,
+          "f1-score": 0.9914893617021276,
+          "support": 237.0
+        },
+        "rotten_apple": {
+          "precision": 0.8666666666666667,
+          "recall": 1.0,
+          "f1-score": 0.9285714285714286,
+          "support": 26.0
+        },
+        "fresh_banana": {
+          "precision": 0.9968051118210862,
+          "recall": 0.9873417721518988,
+          "f1-score": 0.9920508744038156,
+          "support": 316.0
+        },
+        "rotten_banana": {
+          "precision": 0.9739130434782609,
+          "recall": 0.9911504424778761,
+          "f1-score": 0.9824561403508772,
+          "support": 113.0
+        },
+        "fresh_orange": {
+          "precision": 0.9943820224719101,
+          "recall": 1.0,
+          "f1-score": 0.9971830985915493,
+          "support": 177.0
+        },
+        "rotten_orange": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 49.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          233,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          26,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          312,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          112,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          177,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          49
+        ]
+      ]
+    },
+    "ext_test_344": {
+      "n": 344,
+      "present_classes": [
+        "fresh_apple",
+        "rotten_apple",
+        "rotten_banana"
+      ],
+      "accuracy": 0.9680232558139535,
+      "macro_f1_present": 0.9673971032820249,
+      "macro_f1_all6": 0.48369855164101244,
+      "weighted_f1": 0.9679954548942714,
+      "per_class": {
+        "fresh_apple": {
+          "precision": 1.0,
+          "recall": 0.9051724137931034,
+          "f1-score": 0.9502262443438914,
+          "support": 116.0
+        },
+        "rotten_apple": {
+          "precision": 0.9083333333333333,
+          "recall": 1.0,
+          "f1-score": 0.9519650655021834,
+          "support": 109.0
+        },
+        "fresh_banana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "rotten_banana": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 119.0
+        },
+        "fresh_orange": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "rotten_orange": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          105,
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          109,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          119,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "orange_external_500_zeroshot": {
+      "n": 500,
+      "present_classes": [
+        "fresh_orange",
+        "rotten_orange"
+      ],
+      "accuracy": 0.272,
+      "macro_f1_present": 0.4204140090558921,
+      "macro_f1_all6": 0.1401380030186307,
+      "weighted_f1": 0.38700506169215304,
+      "per_class": {
+        "fresh_apple": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "rotten_apple": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "fresh_banana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "rotten_banana": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "fresh_orange": {
+          "precision": 0.8640776699029126,
+          "recall": 0.445,
+          "f1-score": 0.5874587458745875,
+          "support": 200.0
+        },
+        "rotten_orange": {
+          "precision": 0.6619718309859155,
+          "recall": 0.15666666666666668,
+          "f1-score": 0.25336927223719674,
+          "support": 300.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          74,
+          0,
+          0,
+          89,
+          24
+        ],
+        [
+          1,
+          238,
+          0,
+          0,
+          14,
+          47
+        ]
+      ]
+    }
+  }
+}

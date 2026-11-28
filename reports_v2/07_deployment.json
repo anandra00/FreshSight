@@ -18,9 +18,10 @@
       "accuracy": 0.9891,
       "macro_f1": 0.9807,
       "size_mib": 4.1326,
-      "infer_ms_b1": NaN,
+      "infer_ms_b1": 9.131,
       "ci95_low": 0.9803,
-      "ci95_high": 0.9955
+      "ci95_high": 0.9955,
+      "infer_ms_b1_eager": 226.293
     },
     {
       "model": "mobilenetv3small_external_recalibrated_float32",

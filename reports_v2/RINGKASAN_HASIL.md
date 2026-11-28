@@ -41,9 +41,9 @@ sebagai model final karena macro F1 lebih tinggi, model lebih kecil, dan inferen
 
 ## Hasil eksternal 344 crop
 
-| Tahap | Internal 918 | External 344 |
+| Tahap | Internal 918 | External 344 (kanonik) |
 |---|---:|---:|
-| MobileNetV3Small penuh | 99,24% | 61,34% |
+| MobileNetV3Small penuh | 99,24% | 59,01% |
 | + external fine-tune | 88,78% | 95,64% |
 | + recalibrated head (final) | 98,91% | **97,09%** |
 

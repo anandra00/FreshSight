@@ -58,9 +58,9 @@ Proyek ini menggabungkan:
 
 ## Hasil Utama
 
-| Model | Test internal (918) | Macro F1 internal | Test eksternal (344) | Macro F1 eksternal | Ukuran |
+| Model | Test internal (918) | Macro F1 internal | Test eksternal (344) | Macro F1 eksternal (3 kelas hadir) | Ukuran |
 |---|---:|---:|---:|---:|---:|
-| MobileNetV3Small penuh (10 + 15 epoch) | **99,24%** | 0,991 | 61,34% | 0,612 | 4,34 MB |
+| MobileNetV3Small penuh (10 + 15 epoch) | **99,24%** | 0,991 | 59,01% | 0,561 | 4,34 MB |
 | + fine-tune eksternal (AFQC/pisang) | 88,78% | 0,843 | 95,64% | 0,955 | 10,05 MB |
 | **+ head dikalibrasi ulang (final)** | **98,91%** | **0,981** | **97,09%** | **0,970** | 4,33 MB |
 | CNN baseline (25 epoch) | **99,24%** | 0,985 | — | — | 5,16 MB |
@@ -112,8 +112,9 @@ head final adalah linear classifier 6 kelas. Internal 98,91%, external 97,09%.
 > split lama 997 objek level gambar dan **tidak sebanding** dengan hasil v2 level crop.
 > Angka tersebut hanya disimpan sebagai konteks.
 
-> **TFLite:** head final v2 belum diekspor ke TFLite pada run ini. File
-> `models/*.tflite` adalah artefak v1 dan tidak boleh dicampur dengan tabel v2.
+> **TFLite:** model final v2 sudah diekspor ke `models_v2/mobilenetv3small_external_recalibrated_{float32,float16,dynamic}.tflite` dan varian jeruk hijau ke `models_v2/mobilenetv3small_external_green_v2_float16.tflite`. File `models/*.tflite` adalah artefak v1 (historis).
+
+> **Catatan Audit Metodologis:** Split v2 memang bebas duplikat `dHash <= 2`, tetapi audit lanjutan (`outputs/tables/00_audit_leakage_summary.csv`) masih menemukan **3,92%** *horizontal flip* (`flip dHash <= 2`) dan **18,3%** frame sangat mirip (`cos_sim > 0,98`). Selain itu, uraian "alasan tidak fresh" merupakan modul heuristik OpenCV pasca-prediksi yang belum divalidasi ground-truth (bukan keluaran head terlatih). Pelatihan ulang head rekalibrasi v2 yang bebas tumpang tindih validasi tersedia di `notebooks/train_v2_external_recalibration.py`.
 
 ## Demo
 
@@ -300,7 +301,9 @@ Checkpoint stage (`models_v2/*_stage*.keras`) dan cache fitur
 - **Pemilihan model:** CNN dan MobileNet sama-sama 99,24% accuracy; CNN tetap pembanding,
   sedangkan MobileNet dipilih sebagai final karena macro F1 lebih tinggi (0,991 vs 0,985),
   lebih kecil, dan lebih cepat.
-- **TFLite:** head final v2 belum diekspor ke TFLite; artefak TFLite v1 bersifat historis.
+- **TFLite:** model final v2 tersedia dalam format `float32`, `float16`, dan `dynamic` di `models_v2/`; artefak di `models/` bersifat historis v1.
+- **Explainability alasan defek:** penjelasan bercak/tekstur dihitung oleh heuristik OpenCV terpisah (bukan head klasifikasi terlatih) dan belum dievaluasi terhadap anotasi ground-truth alasan.
+- **Audit near-duplicate lanjutan:** pada clean split v2 (`n=918`), masih tersisa 3,92% mirror-flip dan 18,3% kemiripan embedding tinggi (`cos_sim > 0,98`); lihat `outputs/tables/00_audit_leakage_summary.csv`.
 - 16 gambar Wikimedia adalah sanity check, bukan benchmark; terlalu kecil untuk klaim statistik.
 - Klasifikasi bersifat **satu crop → satu label**. Tumpukan buah memerlukan detektor/pipeline
   multi-crop.
@@ -315,7 +318,7 @@ Checkpoint stage (`models_v2/*_stage*.keras`) dan cache fitur
 - [ ] Tambah data apel segar on-tree yang beragam (pucat/pink, terhalang, cahaya berbeda)
 - [ ] Tambah data latih/test jeruk eksternal
 - [x] Perbandingan CNN 25 epoch penuh vs MobileNetV3
-- [ ] Ekspor model final v2 ke TFLite
+- [x] Ekspor model final v2 ke TFLite (`models_v2/*.tflite`)
 - [ ] Deteksi multi-buah + klasifikasi per buah
 
 ## Ucapan Terima Kasih

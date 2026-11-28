@@ -1,7 +1,9 @@
+import sys
 import tensorflow as tf
 from pathlib import Path
 
-ROOT = Path(r"C:\Users\anand\OneDrive\Documents\Semester 5\Pemrosesan CItra\PJBL\Citra + Viskom")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from freshsight_utils import PROJECT_ROOT as ROOT
 model = tf.keras.models.load_model(ROOT / "models" / "mobilenetv3_external.keras", compile=False)
 export_dir = ROOT / "models" / "savedmodel_mobilenetv3_external"
 if not export_dir.exists():

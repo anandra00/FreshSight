@@ -1,5 +1,6 @@
 """Evaluate baseline vs external-data model on the 16 Wikimedia images."""
 
+import sys
 from pathlib import Path
 
 import cv2
@@ -8,9 +9,8 @@ import pandas as pd
 import tensorflow as tf
 from PIL import Image
 
-ROOT = Path(r"C:\Users\anand\OneDrive\Documents\Semester 5\Pemrosesan CItra\PJBL\Citra + Viskom")
-IMG_SIZE = 224
-CLASSES = ["fresh_apple", "rotten_apple", "fresh_banana", "rotten_banana", "fresh_orange", "rotten_orange"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from freshsight_utils import CLASSES, IMG_SIZE, PROJECT_ROOT as ROOT
 
 
 def auto_crop_buah(im, pad=0.08):
@@ -42,7 +42,7 @@ def auto_crop_buah(im, pad=0.08):
 
 
 def predict(model, im):
-    arr = np.asarray(im.convert("RGB").resize((IMG_SIZE, IMG_SIZE), Image.LANCZOS),
+    arr = np.asarray(im.convert("RGB").resize((IMG_SIZE, IMG_SIZE), Image.Resampling.BILINEAR),
                      dtype=np.float32) / 255.0
     prob = model.predict(arr[None], verbose=0)[0]
     return CLASSES[int(prob.argmax())], float(prob.max())

@@ -1,0 +1,3 @@
+model,int_918_acc,int_918_macro_f1,int_918_errors,ext_344_acc,ext_344_macro_f1_present,ext_344_errors,mendeley_400_acc_6cls,mendeley_400_acc_binary,mendeley_green_200_recall,mendeley_blackspot_100_recall,mendeley_canker_100_recall,wikimedia_16_acc,wikimedia_16_correct
+mobilenetv3small_external_recalibrated (Journal Final),0.9891,0.9807,10,0.9709,0.9704,10,0.59,0.96,0.0,0.02,0.01,0.75,12
+mobilenetv3small_external_green_v2 (Web Active),0.9858,0.9799,13,0.9855,0.9852,5,0.9775,0.98,1.0,1.0,0.94,0.6875,11

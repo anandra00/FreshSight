@@ -196,16 +196,21 @@ def prepare_external(force=False):
 
     ext = pd.DataFrame(records)
     ext["label_id"] = ext.label6.map(CLASS_TO_ID)
-    # buang duplikat near-duplicate internal external (pertahankan test)
-    ext = ext.sort_values("split", key=lambda s: s.map({"train": 0, "val": 1, "external_test": 2}))
+    # buang duplikat near-duplicate internal external (prioritaskan external_test -> val -> train)
+    ext = ext.sort_values("split", key=lambda s: s.map({"external_test": 0, "val": 1, "train": 2}))
     keep = []
     kept = []
     for _, row in ext.iterrows():
         with Image.open(ROOT / row.filename) as im:
             h, w, hh = dhash(im), im.width, im.height
+            fh = dhash(im.transpose(Image.Transpose.FLIP_LEFT_RIGHT))
         dup = False
         for k in kept:
-            if popcount64(np.uint64(h) ^ np.uint64(k["hash"])) <= DHASH_THR:
+            h_dist = min(
+                popcount64(np.uint64(h) ^ np.uint64(k["hash"])),
+                popcount64(np.uint64(fh) ^ np.uint64(k["hash"])),
+            )
+            if h_dist <= DHASH_THR:
                 if (abs(w - k["w"]) / max(w, k["w"]) <= SIZE_TOL and
                         abs(hh - k["h"]) / max(hh, k["h"]) <= SIZE_TOL):
                     dup = True
@@ -216,6 +221,11 @@ def prepare_external(force=False):
             keep.append(row)
             kept.append({"hash": h, "w": w, "h": hh})
     ext = pd.DataFrame(keep).reset_index(drop=True)
+
+    # bersihkan folder target agar tidak terjadi duplikasi file antar-run
+    if force and CROPS_EXT_DIR.exists():
+        import shutil
+        shutil.rmtree(CROPS_EXT_DIR)
 
     # tulis crop 224x224
     for i, row in ext.iterrows():
@@ -274,16 +284,23 @@ def metrics_for(model, ds, df, title):
     probs = model.predict(ds, verbose=0)
     y_true = df["label_id"].to_numpy(dtype=int)
     y_pred = probs.argmax(axis=1)
-    rep = classification_report(y_true, y_pred, labels=list(range(len(CLASSES))),
+    present_labels = sorted(np.unique(y_true).tolist())
+    all_labels = list(range(len(CLASSES)))
+    rep = classification_report(y_true, y_pred, labels=all_labels,
                                 target_names=CLASSES, output_dict=True, zero_division=0)
+    macro_present = float(f1_score(y_true, y_pred, labels=present_labels, average="macro", zero_division=0))
+    macro_all6 = float(f1_score(y_true, y_pred, labels=all_labels, average="macro", zero_division=0))
     out = {
         "name": title,
         "n": int(len(df)),
+        "present_classes": [CLASSES[i] for i in present_labels],
         "accuracy": float(accuracy_score(y_true, y_pred)),
-        "macro_f1": float(f1_score(y_true, y_pred, average="macro", zero_division=0)),
-        "weighted_f1": float(f1_score(y_true, y_pred, average="weighted", zero_division=0)),
+        "macro_f1": macro_present,
+        "macro_f1_present": macro_present,
+        "macro_f1_all6": macro_all6,
+        "weighted_f1": float(f1_score(y_true, y_pred, labels=present_labels, average="weighted", zero_division=0)),
         "per_class": {c: {k: float(v) for k, v in rep[c].items()} for c in CLASSES},
-        "confusion_matrix": confusion_matrix(y_true, y_pred, labels=list(range(len(CLASSES)))).tolist(),
+        "confusion_matrix": confusion_matrix(y_true, y_pred, labels=all_labels).tolist(),
     }
     pred = df.copy()
     pred["pred_label"] = [CLASSES[i] for i in y_pred]
@@ -297,7 +314,7 @@ def main():
     ap.add_argument("--prepare-only", action="store_true")
     args = ap.parse_args()
 
-    ext = prepare_external()
+    ext = prepare_external(force=True)
     if args.prepare_only:
         return
 
@@ -307,10 +324,11 @@ def main():
     orig_test = original[original.split == "test"].copy()
 
     ext_train = ext[ext.split == "train"].copy()
+    ext_val = ext[ext.split == "val"].copy()
     ext_test = ext[ext.split == "external_test"].copy()
 
     train = pd.concat([orig_train, ext_train], ignore_index=True)
-    val = orig_val.copy()
+    val = pd.concat([orig_val, ext_val], ignore_index=True)
     test = orig_test.copy()
 
     counts = train["label6"].value_counts().reindex(CLASSES).fillna(0).astype(int)
