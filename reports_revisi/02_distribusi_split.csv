@@ -1,0 +1,7 @@
+label6,train,val,test
+fresh_apple,1121,237,368
+rotten_apple,127,25,25
+fresh_banana,1523,386,339
+rotten_banana,479,106,193
+fresh_orange,1193,242,289
+rotten_orange,233,45,45

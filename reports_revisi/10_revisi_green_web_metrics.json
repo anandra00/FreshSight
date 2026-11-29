@@ -1,0 +1,102 @@
+{
+  "model_name": "mobilenetv3small_revisi_green",
+  "backbone_source": "mobilenetv3small_revisi_recalibrated.keras",
+  "selected_C": 0.3,
+  "disjoint_verified": true,
+  "train_sizes": {
+    "orig_train": 4676,
+    "ext_fit": 2544,
+    "orange_fit": 2520
+  },
+  "val_sizes": {
+    "orig_val": 1041,
+    "ext_val": 119,
+    "ext_holdout": 449,
+    "orange_val": 540
+  },
+  "C_grid": [
+    {
+      "C": 0.03,
+      "val_accuracy": 0.9925546765937645,
+      "val_macro_f1": 0.9909031598415762
+    },
+    {
+      "C": 0.1,
+      "val_accuracy": 0.993485342019544,
+      "val_macro_f1": 0.9917598558873938
+    },
+    {
+      "C": 0.3,
+      "val_accuracy": 0.9944160074453234,
+      "val_macro_f1": 0.9926124025664439
+    },
+    {
+      "C": 1.0,
+      "val_accuracy": 0.9944160074453234,
+      "val_macro_f1": 0.9926124025664439
+    },
+    {
+      "C": 3.0,
+      "val_accuracy": 0.9944160074453234,
+      "val_macro_f1": 0.9925432325543899
+    }
+  ],
+  "benchmarks": {
+    "internal_strict_1259": {
+      "n": 1259,
+      "accuracy": 0.9872915011914217,
+      "macro_f1_present": 0.9668515064808473,
+      "errors": 16
+    },
+    "external_canonical_344": {
+      "n": 344,
+      "accuracy": 0.9738372093023255,
+      "macro_f1_present": 0.9733312261709567,
+      "errors": 9
+    },
+    "orange_external_holdout": {
+      "n": 540,
+      "accuracy": 1.0,
+      "macro_f1_present": 1.0,
+      "errors": 0
+    },
+    "orange_by_folder": {
+      "green_orange": {
+        "n": 180,
+        "accuracy": 1.0,
+        "macro_f1_present": 1.0,
+        "errors": 0
+      },
+      "fresh_orange": {
+        "n": 90,
+        "accuracy": 1.0,
+        "macro_f1_present": 1.0,
+        "errors": 0
+      },
+      "rotten_orange": {
+        "n": 90,
+        "accuracy": 1.0,
+        "macro_f1_present": 1.0,
+        "errors": 0
+      },
+      "blackspotted_orange": {
+        "n": 90,
+        "accuracy": 1.0,
+        "macro_f1_present": 1.0,
+        "errors": 0
+      },
+      "cankered_orange": {
+        "n": 90,
+        "accuracy": 1.0,
+        "macro_f1_present": 1.0,
+        "errors": 0
+      }
+    },
+    "wikimedia_16": {
+      "n": 16,
+      "accuracy": 0.8125,
+      "macro_f1_present": 0.8206349206349205,
+      "errors": 3
+    }
+  }
+}

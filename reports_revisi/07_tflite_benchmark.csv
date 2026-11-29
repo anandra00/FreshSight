@@ -1,0 +1,5 @@
+Model,Accuracy (%),Macro-F1,Size (MiB),Infer (ms/img),Max Prob Diff
+Keras (mobilenetv3small_revisi.keras),98.73,0.965,4.13,5.47,0.0
+mobilenetv3small_revisi_float32.tflite,98.73,0.965,3.6,3.15,3e-06
+mobilenetv3small_revisi_float16.tflite,98.73,0.965,1.87,2.62,0.010564
+mobilenetv3small_revisi_dynamic.tflite,98.73,0.9669,1.09,6.21,0.221279

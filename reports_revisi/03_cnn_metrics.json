@@ -1,0 +1,105 @@
+{
+  "n": 1259,
+  "present_classes": [
+    "fresh_apple",
+    "rotten_apple",
+    "fresh_banana",
+    "rotten_banana",
+    "fresh_orange",
+    "rotten_orange"
+  ],
+  "accuracy": 0.9864972200158856,
+  "macro_f1_present": 0.965128142575093,
+  "macro_f1_all6": 0.965128142575093,
+  "weighted_f1": 0.986172257540708,
+  "per_class": {
+    "fresh_apple": {
+      "precision": 0.9972826086956522,
+      "recall": 0.9972826086956522,
+      "f1-score": 0.9972826086956522,
+      "support": 368.0
+    },
+    "rotten_apple": {
+      "precision": 0.96,
+      "recall": 0.96,
+      "f1-score": 0.96,
+      "support": 25.0
+    },
+    "fresh_banana": {
+      "precision": 0.9911764705882353,
+      "recall": 0.9941002949852508,
+      "f1-score": 0.9926362297496318,
+      "support": 339.0
+    },
+    "rotten_banana": {
+      "precision": 0.9896907216494846,
+      "recall": 0.9948186528497409,
+      "f1-score": 0.9922480620155039,
+      "support": 193.0
+    },
+    "fresh_orange": {
+      "precision": 0.9727891156462585,
+      "recall": 0.9896193771626297,
+      "f1-score": 0.9811320754716981,
+      "support": 289.0
+    },
+    "rotten_orange": {
+      "precision": 0.9473684210526315,
+      "recall": 0.8,
+      "f1-score": 0.8674698795180723,
+      "support": 45.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      367,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      24,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      337,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      192,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0,
+      286,
+      1
+    ],
+    [
+      0,
+      0,
+      1,
+      1,
+      7,
+      36
+    ]
+  ],
+  "ci95_low": 0.771722760607648,
+  "ci95_high": 0.9957907104280747
+}

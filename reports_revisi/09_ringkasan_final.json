@@ -1,0 +1,32 @@
+{
+  "dataset_clean_crops": 6976,
+  "split_strict": {
+    "train": 4676,
+    "val": 1041,
+    "test": 1259
+  },
+  "leakage_audit": {
+    "cluster_leak": 0,
+    "source_leak": 0,
+    "dhash_le2_leak": 0,
+    "flip_dhash_le2_leak": 0,
+    "embedding_cos_gt_098": 173
+  },
+  "cnn_internal": {
+    "acc": 0.9865,
+    "macro_f1": 0.9651,
+    "strict_acc": 0.9853
+  },
+  "mnv3_internal": {
+    "acc": 0.9873,
+    "macro_f1": 0.965,
+    "strict_acc": 0.9862
+  },
+  "tflite_files": [
+    "mobilenetv3small_revisi_dynamic.tflite",
+    "mobilenetv3small_revisi_float16.tflite",
+    "mobilenetv3small_revisi_float32.tflite",
+    "mobilenetv3small_revisi_recalibrated_float16.tflite"
+  ],
+  "external_recalibration_ran": true
+}
